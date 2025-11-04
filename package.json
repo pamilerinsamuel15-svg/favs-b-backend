@@ -1,5 +1,5 @@
 {
-  "name": "favs-bling-backend",
+  "name": "favs-b-backend",
   "version": "1.0.0",
   "description": "Secure configuration backend for Favs Bling",
   "main": "config-server.js",
