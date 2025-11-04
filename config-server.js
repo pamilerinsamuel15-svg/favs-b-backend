@@ -20,7 +20,7 @@ const CONFIG_BACKEND = {
     ADMIN_EMAIL: "surublessing118@gmail.com",
     
     // Backend URL
-    BACKEND_URL: "https://favs-bling-backend.onrender.com",
+    BACKEND_URL: "https://favs-b-backend.onrender.com",
     
     // App Configuration
     APP_NAME: "Favs Bling",
