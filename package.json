@@ -1,0 +1,15 @@
+{
+  "name": "favs-bling-backend",
+  "version": "1.0.0",
+  "description": "Secure configuration backend for Favs Bling",
+  "main": "config-server.js",
+  "scripts": {
+    "start": "node config-server.js"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "keywords": ["configuration", "backend", "favs-bling"],
+  "author": "Favs Bling",
+  "license": "MIT"
+}
